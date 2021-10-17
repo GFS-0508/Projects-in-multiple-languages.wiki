@@ -1,6 +1,6 @@
 **Welcome to the Projects-in-multiple-languages wiki!**
 
-# List of Programs:
+# List of Languages:
 
 ## Python
 - [Downloads](https://github.com/GFS-0508/Projects-in-multiple-languages/tree/Python)
